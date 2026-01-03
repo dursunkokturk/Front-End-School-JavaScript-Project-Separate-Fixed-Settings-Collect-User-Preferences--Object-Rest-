@@ -21,3 +21,15 @@ Geri kalan tüm ayarları:
 Sonuçları console'a yazdırınız.
 
 */
+
+let config = {
+  appName: "FrontendApp",
+  version: "1.2.0",
+  theme: "dark",
+  language: "tr",
+  autoSave: true
+};
+
+const {appName,version,...userPreferences} = config;
+console.log(config);
+console.log(userPreferences);
